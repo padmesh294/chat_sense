@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # ChatSense — Universal Chat Intelligence
 
@@ -20,3 +21,6 @@ ChatSense is a Python and Streamlit application backed by local SQLite (`chatsen
 pip install -r requirements.txt
 streamlit run app.py
 <FollowUp label="Want me to also give you the exact contents for requirements.txt?" query="Give me the exact contents to put inside requirements.txt."/
+=======
+# chat-sense
+>>>>>>> dc048e3430009e0e265019ba6c07bf7b42d86eca
